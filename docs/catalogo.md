@@ -4,10 +4,11 @@ Las categorías y los cuatro productos siguientes sirven para definir el conteni
 
 ## Categorías
 
-- Ropa deportiva para mujer
 - Ropa deportiva para hombre
+- Ropa deportiva para mujer
+- Accesorios deportivos
 - Tops y camisetas
-- Pantalones y leggings
+- Pantalones, shorts y leggings
 
 ## Productos iniciales
 

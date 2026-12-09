@@ -1,22 +1,269 @@
-<!doctype html>
+﻿<!doctype html>
 <html lang="es">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="ActivaFit, tienda de ropa deportiva.">
-  <title>ActivaFit</title>
+  <meta name="description" content="Conoce Activa Fit y explora una selección demostrativa de ropa deportiva para hombre y mujer.">
+  <meta name="theme-color" content="#111318">
+  <title>ACTIVA FIT | Move Beyond Limits</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/styles.css">
   <script src="js/script.js" defer></script>
 </head>
 <body>
-  <header>
-    <h1>ActivaFit</h1>
+  <header class="site-header">
+    <a class="site-header__brand" href="#inicio" aria-label="ACTIVA FIT, inicio">
+      <img src="assets/logo/activa-fit-horizontal.svg" alt="Logotipo de ACTIVA FIT">
+    </a>
+    <nav class="site-nav site-nav--desktop" aria-label="Navegación principal">
+      <ul class="site-nav__list">
+        <li><a href="#colecciones">Colecciones</a></li>
+        <li><a href="#productos">Productos</a></li>
+        <li><a href="#marca">La marca</a></li>
+        <li><a href="#preguntas">Preguntas frecuentes</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+      </ul>
+    </nav>
+    <details class="site-menu">
+      <summary class="site-menu__toggle">Menú</summary>
+    </details>
+    <nav class="site-nav site-nav--mobile" aria-label="Navegación móvil">
+      <ul class="site-nav__list">
+        <li><a href="#colecciones">Colecciones</a></li>
+        <li><a href="#productos">Productos</a></li>
+        <li><a href="#marca">La marca</a></li>
+        <li><a href="#preguntas">Preguntas frecuentes</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+      </ul>
+    </nav>
   </header>
+
   <main>
-    <!-- El contenido de la p�gina se agregar� en una etapa posterior. -->
+    <section class="hero" id="inicio" aria-labelledby="hero-title">
+      <div class="hero__content">
+        <p class="hero__eyebrow">ACTIVA FIT</p>
+        <h1 id="hero-title">MOVE BEYOND LIMITS</h1>
+        <p class="hero__description">Ropa deportiva con estilo urbano para acompañar tu movimiento.</p>
+        <a class="button button--primary" href="#colecciones">Explorar colecciones</a>
+      </div>
+      <figure class="hero__media">
+        <!-- Fotografía Lifestyle pendiente: assets/images/hero-principal.webp -->
+        <figcaption>Espacio reservado para fotografía Lifestyle del hero.</figcaption>
+      </figure>
+    </section>
+
+    <section class="collections" id="colecciones" aria-labelledby="collections-title">
+      <div class="section-heading">
+        <p class="section-heading__eyebrow">Encuentra tu estilo</p>
+        <h2 id="collections-title">Colecciones destacadas</h2>
+      </div>
+      <div class="collections__grid">
+        <article class="collection-card">
+          <figure class="collection-card__media">
+            <!-- Lifestyle masculina pendiente: assets/images/coleccion-masculina.webp -->
+            <figcaption>Espacio reservado para fotografía Lifestyle de colección masculina.</figcaption>
+          </figure>
+          <h3>Hombre</h3>
+          <a class="button button--secondary" href="#productos">Explorar selección</a>
+        </article>
+        <article class="collection-card">
+          <figure class="collection-card__media">
+            <!-- Studio femenina pendiente: assets/images/coleccion-femenina.webp -->
+            <figcaption>Espacio reservado para fotografía Studio de colección femenina.</figcaption>
+          </figure>
+          <h3>Mujer</h3>
+          <a class="button button--secondary" href="#productos">Explorar selección</a>
+        </article>
+        <article class="collection-card">
+          <figure class="collection-card__media">
+            <!-- Fotografía Studio de prendas pendiente: assets/images/coleccion-conjunto.webp -->
+            <figcaption>Espacio reservado para fotografía Studio de prendas deportivas.</figcaption>
+          </figure>
+          <h3>Accesorios y prendas</h3>
+          <a class="button button--secondary" href="#productos">Ver productos</a>
+        </article>
+      </div>
+    </section>
+
+    <section class="products" id="productos" aria-labelledby="products-title">
+      <div class="section-heading">
+        <p class="section-heading__eyebrow">Selección demostrativa</p>
+        <h2 id="products-title">Productos populares</h2>
+      </div>
+      <div class="products__grid">
+        <article class="product-card">
+          <figure class="product-card__media">
+            <!-- Studio pendiente: assets/images/camiseta-pulse.webp -->
+            <figcaption>Espacio reservado para fotografía Studio de la Camiseta Pulse.</figcaption>
+          </figure>
+          <h3>Camiseta Pulse</h3>
+          <p class="product-card__description">Camiseta deportiva de diseño sencillo para entrenamiento o uso diario.</p>
+          <p class="product-card__price">$89.900 COP <span>(precio demostrativo)</span></p>
+        </article>
+        <article class="product-card">
+          <figure class="product-card__media">
+            <!-- Studio pendiente: assets/images/legging-motion.webp -->
+            <figcaption>Espacio reservado para fotografía Studio del Legging Motion.</figcaption>
+          </figure>
+          <h3>Legging Motion</h3>
+          <p class="product-card__description">Legging deportivo de corte largo y estilo minimalista.</p>
+          <p class="product-card__price">$129.900 COP <span>(precio demostrativo)</span></p>
+        </article>
+        <article class="product-card">
+          <figure class="product-card__media">
+            <!-- Studio pendiente: assets/images/short-sprint.webp -->
+            <figcaption>Espacio reservado para fotografía Studio del Short Sprint.</figcaption>
+          </figure>
+          <h3>Short Sprint</h3>
+          <p class="product-card__description">Short deportivo ligero de silueta simple.</p>
+          <p class="product-card__price">$99.900 COP <span>(precio demostrativo)</span></p>
+        </article>
+        <article class="product-card">
+          <figure class="product-card__media">
+            <!-- Studio pendiente: assets/images/top-core.webp -->
+            <figcaption>Espacio reservado para fotografía Studio del Top Core.</figcaption>
+          </figure>
+          <h3>Top Core</h3>
+          <p class="product-card__description">Top deportivo de diseño limpio para combinar con prendas de entrenamiento.</p>
+          <p class="product-card__price">$79.900 COP <span>(precio demostrativo)</span></p>
+        </article>
+      </div>
+      <p class="products__note">Los productos y precios son demostrativos y no corresponden a una oferta comercial real.</p>
+    </section>
+
+    <section class="benefits" id="beneficios" aria-labelledby="benefits-title">
+      <div class="section-heading">
+        <p class="section-heading__eyebrow">Activa tu movimiento</p>
+        <h2 id="benefits-title">Una propuesta para moverte</h2>
+      </div>
+      <ul class="benefits__list">
+        <li class="benefits__item benefits__item--first">Estilo deportivo y urbano</li>
+        <li class="benefits__item">Diseños para entrenamiento y uso diario</li>
+        <li class="benefits__item benefits__item--third">Opciones para hombre y mujer</li>
+      </ul>
+    </section>
+
+    <section class="brand" id="marca" aria-labelledby="brand-title">
+      <div class="brand__content">
+        <p class="section-heading__eyebrow">Nuestra identidad</p>
+        <h2 id="brand-title">Activa tu camino</h2>
+        <p class="brand__description">Activa Fit reúne una mirada urbana y deportiva en una propuesta de estilo minimalista, pensada para acompañar el movimiento y la vida cotidiana.</p>
+        <p class="brand__slogan">MOVE BEYOND LIMITS</p>
+      </div>
+      <figure class="brand__media">
+        <!-- Lifestyle pendiente: assets/images/presentacion-marca.webp -->
+        <figcaption>Espacio reservado para fotografía Lifestyle de identidad urbana y deportiva.</figcaption>
+      </figure>
+    </section>
+
+    <section class="testimonials" id="testimonios" aria-labelledby="testimonials-title">
+      <div class="section-heading">
+        <p class="section-heading__eyebrow">Voces de la comunidad</p>
+        <h2 id="testimonials-title">Testimonios</h2>
+      </div>
+      <p>Las opiniones se añadirán cuando existan testimonios autorizados. No se incluyen testimonios ficticios.</p>
+    </section>
+
+    <section class="faq" id="preguntas" aria-labelledby="faq-title">
+      <div class="section-heading">
+        <p class="section-heading__eyebrow">Información</p>
+        <h2 id="faq-title">Preguntas frecuentes</h2>
+      </div>
+      <div class="faq__list">
+        <details class="faq__item">
+          <summary>¿Qué tipo de ropa ofrece ActivaFit?</summary>
+          <p>ActivaFit presenta prendas deportivas de estilo urbano, pensadas para combinar comodidad y diseño en el entrenamiento y el día a día.</p>
+        </details>
+        <details class="faq__item">
+          <summary>¿Qué prendas puedo encontrar?</summary>
+          <p>Encontrarás camisetas, leggings, shorts, tops y otras prendas deportivas.</p>
+        </details>
+        <details class="faq__item">
+          <summary>¿Cómo puedo elegir una prenda?</summary>
+          <p>Puedes explorar las colecciones y consultar las características de cada producto para encontrar el estilo que buscas.</p>
+        </details>
+        <details class="faq__item">
+          <summary>¿La ropa deportiva se puede utilizar a diario?</summary>
+          <p>Sí. Muchas prendas deportivas también pueden formar parte de conjuntos casuales y urbanos.</p>
+        </details>
+        <details class="faq__item">
+          <summary>¿Cómo puedo conocer más sobre un producto?</summary>
+          <p>Puedes consultar los canales de contacto de ActivaFit para solicitar información sobre las prendas.</p>
+        </details>
+      </div>
+    </section>
+
+    <section class="contact" id="contacto" aria-labelledby="contact-title">
+      <div class="contact__info">
+        <div class="section-heading">
+          <p class="section-heading__eyebrow">Hablemos</p>
+          <h2 id="contact-title">Contacto</h2>
+        </div>
+        <div class="contact__channels" aria-label="Canales de contacto próximos">
+          <div class="contact__channel">
+            <svg class="contact__icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+              <rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="2"/>
+              <circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/>
+              <circle cx="17.5" cy="6.5" r="1" fill="currentColor"/>
+            </svg>
+            <h3>Instagram</h3>
+            <p>Próximamente</p>
+          </div>
+          <div class="contact__channel">
+            <svg class="contact__icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+              <path d="M20 11.5a8 8 0 0 1-11.8 7L4 20l1.5-4A8 8 0 1 1 20 11.5Z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+              <path d="M9 8.5c.5 3 2 4.5 5 5l1-1.5-2-1-1 1c-1-.4-1.6-1-2-2l1-1-1-2L9 8.5Z" fill="currentColor"/>
+            </svg>
+            <h3>WhatsApp</h3>
+            <p>Próximamente</p>
+          </div>
+          <div class="contact__channel">
+            <svg class="contact__icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+              <rect x="3" y="5" width="18" height="14" rx="2" fill="none" stroke="currentColor" stroke-width="2"/>
+              <path d="m4 7 8 6 8-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+            </svg>
+            <h3>Correo electrónico</h3>
+            <p>Próximamente</p>
+          </div>
+        </div>
+      </div>
+      <form class="contact__form" id="contact-form">
+        <div class="contact__field">
+          <label for="contact-name">Nombre</label>
+          <input id="contact-name" name="name" type="text" placeholder="Escribe tu nombre" required>
+        </div>
+        <div class="contact__field">
+          <label for="contact-email">Correo electrónico</label>
+          <input id="contact-email" name="email" type="email" placeholder="Escribe tu correo electrónico" required>
+        </div>
+        <div class="contact__field">
+          <label for="contact-subject">Asunto</label>
+          <input id="contact-subject" name="subject" type="text" placeholder="Escribe el asunto" required>
+        </div>
+        <div class="contact__field">
+          <label for="contact-message">Mensaje</label>
+          <textarea id="contact-message" name="message" rows="5" placeholder="Escribe tu mensaje" required></textarea>
+        </div>
+        <button class="button button--primary" type="submit">Enviar mensaje</button>
+      </form>
+    </section>
   </main>
-  <footer>
-    <p>&copy; ActivaFit</p>
+
+  <footer class="site-footer">
+    <a class="site-footer__brand" href="#inicio">ACTIVA FIT</a>
+    <p class="site-footer__slogan">MOVE BEYOND LIMITS</p>
+    <nav class="site-footer__nav" aria-label="Navegación del pie de página">
+      <ul>
+        <li><a href="#colecciones">Colecciones</a></li>
+        <li><a href="#productos">Productos</a></li>
+        <li><a href="#marca">La marca</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+      </ul>
+    </nav>
+    <p class="site-footer__contact">Canales de contacto pendientes de definición.</p>
+    <p class="site-footer__copyright">&copy; Activa Fit. Proyecto académico demostrativo.</p>
   </footer>
 </body>
 </html>

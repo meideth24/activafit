@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 166" role="img" aria-labelledby="title desc">
+  <title id="title">Monograma AF — Activa Fit</title>
+  <desc id="desc">Monograma geométrico azul con una A simétrica y una F de dos barras separadas por un canal diagonal uniforme.</desc>
+  <g fill="#246BFD">
+    <!-- A: simétrica respecto al eje vertical x=105. -->
+    <path d="
+      M 0 133
+      L 105 13
+      L 210 133
+      L 166 133
+      L 105 63
+      L 44 133
+      Z
+    "/>
+
+    <!-- Triángulo interior inferior de la A, centrado y simétrico. -->
+    <path d="M 69 133 L 105 91 L 141 133 Z"/>
+
+    <!-- F: dos barras paralelas, con ángulos y separación visual coherentes. -->
+    <!-- La diagonal interior de ambas barras sigue la misma dirección. -->
+    <path d="M 125 13 H 290 L 263 45 H 152 Z"/>
+    <path d="M 166 60 H 251 L 224 92 H 193 Z"/>
+  </g>
+</svg>

@@ -1,14 +1,16 @@
 ﻿# Estructura de contenido de ActivaFit
 
-Las secciones se plantean en este orden para conducir desde la presentación de la marca hasta la exploración del catálogo y la información final.
+Las secciones se presentan en el orden previsto para la landing page.
 
 | Orden y sección | Objetivo | Contenido previsto | Elementos visuales y acciones |
 |---|---|---|---|
-| 1. Encabezado y navegación | Identificar la marca y facilitar el recorrido. | Logotipo o nombre ActivaFit y enlaces a las secciones principales. | Fondo oscuro, acento azul eléctrico y navegación adaptable; los enlaces llevan a las secciones de la misma página. |
-| 2. Portada principal | Comunicar en pocos segundos el carácter de la tienda. | Frase breve de marca y una invitación a explorar la ropa deportiva. | Fotografía de estudio predominante, tipografía clara y botón de llamada a la acción que conduce al catálogo. |
-| 3. Categorías | Ayudar a encontrar rápidamente el tipo de producto. | Categorías iniciales: mujer, hombre, tops y camisetas, y pantalones y leggings. | Tarjetas con imagen y título; cada tarjeta puede enlazar visualmente a la zona de productos correspondiente. |
-| 4. Productos destacados | Mostrar una muestra concreta del catálogo. | Cuatro productos iniciales con descripción y precio claramente demostrativo. | Tarjetas de producto con fotografía de estudio, nombre, texto breve y precio en COP. Acción visual para consultar o explorar; el canal de consulta queda pendiente. |
-| 5. Identidad ActivaFit | Reforzar el estilo y propósito de la marca. | Texto breve sobre una propuesta deportiva urbana, funcional y de estética minimalista. | Composición limpia con fotografía lifestyle complementaria y bloques de texto breves. |
-| 6. Cierre y contacto | Facilitar el acceso a información final y una vía de contacto. | Enlaces de navegación repetidos y espacio para datos de contacto o redes, cuando se definan. | Fondo oscuro, acentos discretos y enlaces; no se mostrarán datos ficticios. |
+| 1. Header y navegación | Identificar la marca y facilitar el recorrido. | Nombre o logotipo ActivaFit y enlaces a las secciones. | Fondo oscuro, acento azul eléctrico y navegación adaptable; enlaces a secciones de la página. |
+| 2. Hero | Presentar la propuesta de ActivaFit e invitar a explorar. | Frase breve de marca y llamada a explorar la tienda. | Fotografía Lifestyle, tipografía clara y botón que conduce a las colecciones. |
+| 3. Colecciones destacadas | Facilitar la exploración por colección. | Colecciones organizadas por público o tipo de producto. | Combinación de fotografías Lifestyle y Studio, con tarjetas tituladas y enlaces internos. |
+| 4. Productos populares | Mostrar una selección breve del catálogo. | Cuatro productos de muestra con descripción y precio ilustrativo. | Fotografías Studio y tarjetas con nombre, descripción, precio en COP y acción visual para explorar. |
+| 5. Beneficios | Resumir atributos generales de la propuesta de marca. | Mensajes breves sobre comodidad, estilo y uso deportivo. | Bloques gráficos sencillos con iconos; los mensajes se definirán sin afirmar condiciones comerciales no aprobadas. |
+| 6. Presentación de marca | Comunicar la identidad de ActivaFit. | Texto breve sobre su estilo urbano, deportivo y minimalista. | Fotografía Lifestyle y composición limpia con texto breve. |
+| 7. Testimonios | Reservar un espacio para opiniones de clientes. | Testimonios por definir cuando existan opiniones autorizadas. | Tarjetas de texto; no se publicarán testimonios inventados. |
+| 8. Preguntas frecuentes | Responder dudas comunes de forma clara. | Preguntas y respuestas por definir según la información aprobada. | Lista o paneles desplegables; el contenido se completará cuando se definan las respuestas. |
+| 9. Contacto y footer | Cerrar la página y facilitar el acceso a datos de contacto. | Enlaces de navegación y espacios para contacto o redes, cuando se definan. | Fondo oscuro, acentos discretos y enlaces; no se mostrarán datos ficticios. |
 
-La navegación y las llamadas a la acción se limitan al recorrido dentro de la landing page hasta que se apruebe un canal comercial o de contacto.

@@ -1,0 +1,16 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 166" role="img" aria-labelledby="logo-title logo-description">
+  <title id="logo-title">ACTIVA FIT</title>
+  <desc id="logo-description">Monograma AF azul a la izquierda del nombre ACTIVA en blanco y FIT en azul.</desc>
+
+  <!-- Trazados copiados sin cambios del monograma AF aprobado. -->
+  <g fill="#246BFD">
+    <path d="M 0 133 L 105 13 L 210 133 L 166 133 L 105 63 L 44 133 Z"/>
+    <path d="M 69 133 L 105 91 L 141 133 Z"/>
+    <path d="M 125 13 H 290 L 263 45 H 152 Z"/>
+    <path d="M 166 60 H 251 L 224 92 H 193 Z"/>
+  </g>
+
+  <!-- Texto editable; requiere Space Grotesk disponible en la página. -->
+  <text x="330" y="103" fill="#FFFFFF" font-family="Space Grotesk, Arial, sans-serif" font-size="58" font-weight="700" letter-spacing="1">ACTIVA</text>
+  <text x="558" y="103" fill="#246BFD" font-family="Space Grotesk, Arial, sans-serif" font-size="58" font-weight="700" letter-spacing="1">FIT</text>
+</svg>
