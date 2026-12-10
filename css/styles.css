@@ -1,4 +1,4 @@
-﻿/* ActivaFit: estilos generales y encabezado */
+﻿/*estilos generales y encabezado */
 
 :root {
   --color-black: #111318;
@@ -25,9 +25,7 @@ body {
   line-height: 1.5;
 }
 
-h1,
-h2,
-h3 {
+h1,h2,h3 {
   font-family: var(--font-heading);
 }
 
@@ -126,8 +124,7 @@ a:focus-visible {
 }
 
 
-
-/* Hero */
+/* contendido de Hero */
 .hero {
   display: grid;
   grid-template-columns: 1fr 1.15fr;
@@ -189,8 +186,6 @@ a:focus-visible {
   border-radius: inherit;
   object-fit: contain;
 }
-
-
 
 /* Colecciones destacadas */
 .collections {
@@ -261,10 +256,6 @@ a:focus-visible {
 .collection-card .button {
   margin-top: auto;
 }
-
-
-
-
 
 /* Productos populares */
 .products {
@@ -458,8 +449,7 @@ a:focus-visible {
   text-align: center;
 }
 
-.testimonials .section-heading,
-.faq .section-heading {
+.testimonials .section-heading,.faq .section-heading {
   margin-bottom: 20px;
 }
 
@@ -558,8 +548,7 @@ a:focus-visible {
   font-weight: 500;
 }
 
-.contact__field input,
-.contact__field textarea {
+.contact__field input,.contact__field textarea {
   width: 100%;
   padding: 12px;
   border: 1px solid var(--color-graphite);
@@ -588,8 +577,7 @@ a:focus-visible {
   color: var(--color-white);
 }
 
-.contact__field input:focus,
-.contact__field textarea:focus {
+.contact__field input:focus,.contact__field textarea:focus {
   outline: 2px solid var(--color-blue);
   outline-offset: 2px;
 }
@@ -687,8 +675,7 @@ a:focus-visible {
   color: var(--color-blue);
 }
 
-.site-footer__contact,
-.site-footer__copyright {
+.site-footer__contact,.site-footer__copyright {
   margin: 16px 0 0;
   color: var(--color-steel);
   font-size: 13px;
@@ -846,21 +833,17 @@ a:focus-visible {
     margin: 48px auto;
   }
 
-  .collections .section-heading h2,
-  .products .section-heading h2,
-  .testimonials .section-heading h2,
-  .faq .section-heading h2,
+  .collections .section-heading h2,.products .section-heading h2,
+  .testimonials .section-heading h2,.faq .section-heading h2,
   .contact .section-heading h2 {
     font-size: 30px;
   }
 
-  .collections__grid,
-  .products__grid {
+  .collections__grid,.products__grid {
     grid-template-columns: 1fr;
   }
 
-  .collection-card__media,
-  .product-card__media {
+  .collection-card__media,.product-card__media {
     height: 240px;
   }
 
@@ -897,9 +880,7 @@ a:focus-visible {
     height: 280px;
   }
 
-  .testimonials,
-  .faq,
-  .contact {
+  .testimonials,.faq,.contact {
     margin: 52px auto;
   }
 
