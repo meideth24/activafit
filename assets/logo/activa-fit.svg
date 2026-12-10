@@ -1,0 +1,19 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 150" role="img" aria-labelledby="logo-title logo-desc">
+  <title id="logo-title">ACTIVA FIT</title>
+  <desc id="logo-desc">Logotipo ACTIVA FIT con monograma AF geométrico y eslogan MOVE BEYOND LIMITS.</desc>
+
+  <!-- A triangular: el segundo contorno define el espacio negativo interior. -->
+  <path fill="#246BFD" fill-rule="evenodd" d="M8 130 66 16h18l62 114h-27L75 48 35 130H8Zm47 0 21-40 24 40H55Z"/>
+
+  <!-- F: tres barras separadas; sus extremos escalonados forman un canal diagonal transparente respecto a la A. -->
+  <g fill="#246BFD">
+    <path d="M111 16h94l-20 24h-54l-20-24Z"/>
+    <path d="M132 53h66l-19 22h-30l-17-22Z"/>
+    <path d="M153 87h38l-18 21h-12l-8-21Z"/>
+  </g>
+
+  <!-- Nombre y eslogan. -->
+  <text x="250" y="83" fill="#FFFFFF" font-family="Space Grotesk, Arial, sans-serif" font-size="62" font-weight="700" letter-spacing="1">ACTIVA</text>
+  <text x="491" y="83" fill="#246BFD" font-family="Space Grotesk, Arial, sans-serif" font-size="62" font-weight="700" letter-spacing="1">FIT</text>
+  <text x="253" y="120" fill="#FFFFFF" font-family="Inter, Arial, sans-serif" font-size="19" font-style="italic" font-weight="500" letter-spacing="7">MOVE BEYOND LIMITS</text>
+</svg>

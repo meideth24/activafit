@@ -1,0 +1,10 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 140" role="img" aria-labelledby="favicon-title">
+  <title id="favicon-title">AF</title>
+  <!-- Monograma AF con el mismo espacio negativo diagonal que el logotipo principal. -->
+  <path fill="#246BFD" fill-rule="evenodd" d="M8 130 66 16h18l62 114h-27L75 48 35 130H8Zm47 0 21-40 24 40H55Z"/>
+  <g fill="#246BFD">
+    <path d="M111 16h94l-20 24h-54l-20-24Z"/>
+    <path d="M132 53h66l-19 22h-30l-17-22Z"/>
+    <path d="M153 87h38l-18 21h-12l-8-21Z"/>
+  </g>
+</svg>

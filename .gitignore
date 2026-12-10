@@ -2,6 +2,6 @@
 .DS_Store
 Thumbs.db
 
-# Configuración local del editor
+# Configuracion local del editor
 .vscode/
 .idea/
